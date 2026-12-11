@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.doctorpetit.cockpit",
+    "sha256_cert_fingerprints": [
+      "2B:EF:B0:60:A5:FB:A3:C6:DD:5A:55:EC:EE:4C:81:A0:88:5A:F5:D7:3C:2F:88:59:98:98:37:0A:37:AE:A4:82"
+    ]
+  }
+}]
